@@ -1,5 +1,3 @@
-# config.py（新写法，安全）
-
 import streamlit as st
 
 def DB_CONFIG():
